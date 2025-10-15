@@ -1,0 +1,17 @@
+{
+  "name": "edu.app",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "http-server . -p 3000 -o -c-1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@lottiefiles/dotlottie-web": "^0.54.1"
+  }
+}

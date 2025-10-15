@@ -1,0 +1,229 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Ancizar+Sans:ital,wght@0,100..1000;1,100..1000&family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Orbitron:wght@400..900&family=Rubik:ital,wght@0,300..900;1,300..900&family=Share+Tech&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: "Barlow", sans-serif; border: none; outline: none; }
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: fit-content;
+    flex-flow: column nowrap;
+    width: 100vw;
+    padding-top: 60px;
+}
+
+[data-theme="dark"] {
+    background: black;
+    color: white;
+    border-color: white;
+}
+
+[data-theme="light"] {
+    background: white;
+    color: black;
+    border-color: black;
+}
+
+a {
+    text-decoration: none;
+    color: rgb(214, 214, 214);
+    transition: all 0.3s ease;
+}
+
+a:hover {
+    color: white;
+}
+
+
+li {
+    list-style: none;
+}
+
+button {
+    cursor: pointer;
+    background-color: white;
+    color: black;
+    padding: 8px 14px;
+    border-radius: 6px;
+    width: fit-content;
+    font-weight: 700;
+    transition: all 0.3s ease;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 60px;
+    width: 100%;
+    background: rgb(24, 24, 24);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+    padding: 0 20px;
+}
+
+.navigation {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+main, .hero {
+    width: 100%;
+    background: rgb(24, 24, 24);
+}
+
+.hero {
+    height: 90vh;
+    padding: 50px 20px 20px 0px;
+    gap: 20px;
+    position: relative;
+    overflow-y: hidden;
+}
+
+.hero-text {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-flow: row nowrap;
+    gap: 70px;
+    text-align: left;
+    padding: 150px 20px;
+}
+
+.hero-text > div {
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.hero-text > h1 {
+    font-size: 60px;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+}
+
+.hero-text > div > p {
+    font-size: 14px;
+    font-weight: 500;
+    opacity: 0.8;
+    margin-bottom: 10px;
+}
+@keyframes write {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes erase {
+    from {
+        opacity: 1;
+        transform: translateY(0);
+    }
+    to {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+}
+
+/* Ensure spans start hidden but become visible after animation */
+.typing-char {
+    display: inline-block;
+    opacity: 0;
+    text-wrap: nowrap;
+}
+
+.hero-cards-container {
+    position: absolute;
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    bottom: -10px;
+    right: 20%;
+}
+
+.hero-cards {
+    background: rgb(34, 34, 34);
+    border-radius: 12px;
+    padding: 20px;
+    width: 220px;
+    height: 280px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-flow: column nowrap;
+    gap: 15px;
+    transition: all 0.3s ease;
+    position: absolute;
+    transform: translateY(-30px);
+}
+
+
+.hero-cards:nth-child(1) {
+    background: linear-gradient(to top right, rgb(255, 100, 100), rgb(255, 0, 150));
+    transition: all 0.3s ease;
+    animation: sproutUp1 0.5s ease forwards;
+    z-index: 20;
+}
+
+.hero-cards:nth-child(2) {
+    z-index: 10;
+    background: linear-gradient(to top right, rgb(100, 100, 255), rgb(0, 150, 255));
+    animation: sproutUp2 0.5s ease forwards;
+}
+
+.hero-cards:nth-child(3) {
+    background: linear-gradient(to top right, rgb(100, 255, 100), rgb(0, 150, 0));
+    transition: all 0.3s ease;
+    animation: sproutUp3 0.5s ease forwards;
+}
+
+@keyframes sproutUp1 {
+    from {
+        transform: scale(0.8) translateX(-10px) translateY(-20px);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1) translateX(-120px)  translateY(20px);
+        rotate: -14deg;
+        opacity: 1;
+    }
+}
+
+@keyframes sproutUp2 {
+    from {
+        transform: scale(0.8) translateX(0px) translateY(-20px);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1) translateX(0px) translateY(20px);
+        rotate: -4deg;
+        opacity: 1;
+    }
+}
+
+@keyframes sproutUp3 {
+    from {
+        transform: scale(0.8) translateX(10px) translateY(-20px);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1) translateX(100px) translateY(20px);
+        rotate: 6deg;
+        opacity: 1;
+    }
+}

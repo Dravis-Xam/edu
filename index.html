@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EDU APP</title>
+    <link rel="stylesheet" href="./src/styles/static/index.css"></link>
+    <script
+        src="https://unpkg.com/@lottiefiles/dotlottie-wc@0.8.1/dist/dotlottie-wc.js"
+        type="module"
+    ></script>
+    <script type="module" src="./src/scripts/main.js"></script>
+</head>
+<body data-theme="dark">
+    <header>
+        <h3 style="cursor: pointer;">Enum</h3>
+        <div class="navigation">
+            <a href="#">Home</a>
+            <a href="#">Courses</a>
+            <a href="#">Careers</a>
+            <a href="#">Spaces</a>
+            <a href="#">News</a>
+        </div>
+        <button class="auth-button">Join now</button>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="hero-text">
+                <h1 id="hero-title" style="width: 50%;">Learn. Grow. Succeed.</h1>
+                <div>
+                    <p style="color: rgb(231, 231, 231);">Join thousands of learners worldwide and unlock your potential with our expert-led courses.</p>
+                    <button style="border-radius: 100px;">Get Started</button>
+                </div>
+            </div>
+            <div class="hero-animation">
+                <canvas id="book-canvas"></canvas>
+            </div>
+            <div class="hero-cards-container">
+                <div class="hero-cards">
+                    <div>
+                        <canvas id="code-canvas"></canvas>
+                        <h3>Programming</h3>
+                    </div>
+                    <div>
+                        <p>Learn programming ...</p>
+                        <button>Explore</button>
+                    </div>
+                </div>
+                <div class="hero-cards">
+                    <div>
+                        <canvas id="leadership-canvas"></canvas>
+                        <h3>Leadership</h3>
+                    </div>
+                    <div>
+                        <p>Master leadership ...</p>
+                        <button>Explore</button>
+                    </div>
+                </div>
+                <div class="hero-cards">
+                    <div>
+                        <canvas id="design-canvas"></canvas>
+                        <h3>Design</h3>
+                    </div>
+                    <div>
+                        <p>Explore design ...</p>
+                        <button>Explore</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2024 EDU APP. All rights reserved.</p>
+    </footer>
+</body>
+</html>
